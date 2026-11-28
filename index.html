@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>王凯峰 · 个人主页</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: -apple-system, "PingFang SC", "Microsoft YaHei", system-ui, sans-serif; }
+        body { background: #f4f7fa; color: #222; line-height: 1.7; }
+        .container { max-width: 800px; margin: 0 auto; padding: 40px 20px; }
+
+        header { background: #fff; border-radius: 16px; padding: 36px 24px; text-align: center; box-shadow: 0 2px 12px rgba(0,0,0,.08); margin-bottom: 20px; }
+        .avatar { width: 120px; height: 160px; object-fit: cover; border-radius: 12px; border: 3px solid #e8eef7; margin-bottom: 16px; }
+        h1 { font-size: 26px; margin-bottom: 6px; }
+        .subtitle { color: #666; margin-bottom: 10px; }
+        .tagline { color: #3478f6; font-size: 15px; }
+
+        .card { background: #fff; border-radius: 12px; padding: 24px; margin-bottom: 20px; box-shadow: 0 2px 10px rgba(0,0,0,.06); }
+        h2 { font-size: 19px; margin-bottom: 14px; border-left: 4px solid #3478f6; padding-left: 10px; }
+        ul { padding-left: 20px; }
+        li { margin: 8px 0; }
+        a { color: #3478f6; text-decoration: none; }
+        a:hover { text-decoration: underline; }
+
+        .progress-item { margin: 14px 0; }
+        .progress-label { display: flex; justify-content: space-between; font-size: 14px; margin-bottom: 6px; }
+        .bar { height: 8px; background: #eef2f7; border-radius: 4px; overflow: hidden; }
+        .bar > span { display: block; height: 100%; border-radius: 4px; background: linear-gradient(90deg, #3478f6, #5aa0ff); }
+
+        .school-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
+        .school { background: #f7faff; border-radius: 10px; padding: 14px; text-align: center; }
+        .school .name { font-weight: 600; margin-bottom: 4px; }
+        .school .level { font-size: 13px; color: #666; }
+
+        footer { text-align: center; margin-top: 30px; color: #888; font-size: 13px; }
+
+        @media (max-width: 560px) {
+            .school-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <img class="avatar" src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Q37FbFYlKohtZsxYF8rcShSjnBf" alt="个人证件照">
+            <h1>王凯峰</h1>
+            <div class="subtitle">宝鸡文理学院 · 机械设计制造及其自动化 · 大一</div>
+            <div class="tagline">目标：考研上岸，持续打牢数学、英语与机械专业基础</div>
+        </header>
+
+        <div class="card">
+            <h2>📌 关于我</h2>
+            <p>机械专业在校生，长期规划考研。正在系统补高数、英语基础，整理学习笔记，记录备考进度，希望按部就班完成从大一到研考的长线准备。</p>
+        </div>
+
+        <div class="card">
+            <h2>📚 学习方向</h2>
+            <ul>
+                <li>数学：高等数学、线性代数，为考研数学打底</li>
+                <li>英语：四级备考，语法梳理 + 单词长期积累</li>
+                <li>专业课：机械制图、CAD、UG、机械设计基础</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2>🎯 备考进度</h2>
+            <div class="progress-item">
+                <div class="progress-label"><span>高等数学基础</span><span>进行中</span></div>
+                <div class="bar"><span style="width: 35%"></span></div>
+            </div>
+            <div class="progress-item">
+                <div class="progress-label"><span>英语单词 / 语法</span><span>进行中</span></div>
+                <div class="bar"><span style="width: 25%"></span></div>
+            </div>
+            <div class="progress-item">
+                <div class="progress-label"><span>机械专业课</span><span>起步</span></div>
+                <div class="bar"><span style="width: 15%"></span></div>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>🏫 意向院校</h2>
+            <div class="school-grid">
+                <div class="school">
+                    <div class="name">西安交通大学</div>
+                    <div class="level">C9 · 985 · 数一英一</div>
+                </div>
+                <div class="school">
+                    <div class="name">西北工业大学</div>
+                    <div class="level">985 · 国防七子 · 数一英一</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>📝 笔记与资料</h2>
+            <ul>
+                <li><a href="#">高数易错点笔记</a></li>
+                <li><a href="#">英语语法学习打卡</a></li>
+                <li><a href="#">考研择校对比</a></li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2>📬 联系方式</h2>
+            <p>邮箱：2164804242@qq.com</p>
+        </div>
+
+        <footer>© 2026 王凯峰 · 个人学习主页</footer>
+    </div>
+</body>
+</html>
